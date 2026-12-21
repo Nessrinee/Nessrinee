@@ -1,71 +1,53 @@
-# Hi, I'm Nesrine 👋
 
-**Cloud Devops & Platform Engineer** based in Tunisia 🇹🇳 Open to relocation and visa sponsorship opportunities 🌍
-I design, automate, and operate production infrastructure with a focus on **Kubernetes**, **AWS**, **Terraform**, and **GitOps**. 5 years building cloud-native platforms that are reliable, scalable, and secure.
+<div align="center">Hi, I'm Nesrine Marouani 👋
+Cloud & DevOps Engineer | AWS • Kubernetes • Terraform • GitOps
+<p>
+  <a href="https://devops-portfolio-devops.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
+  <a href="mailto:nesrine.marouani22@hotmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>Based in Tunisia 🇹🇳 · Open to international opportunities · Available immediately
+</div>👩‍💻 About Me
+I'm a Cloud & DevOps Engineer with 5 years of experience building and improving cloud-native environments. I focus on automating infrastructure, streamlining CI/CD, and operating secure, reliable Kubernetes platforms.
+- ☁️ Building and automating infrastructure on AWS with Terraform.
+- 🚀 Improving delivery workflows with GitHub Actions and ArgoCD.
+- 🐳 Containerizing and orchestrating applications with Docker, Kubernetes, and Helm.
+- 🔐 Applying DevSecOps practices, including IAM, workload identity, and vulnerability scanning.
+- 📈 Interested in platform engineering, reliability, and cloud automation.
+🧰 Tech Stack
+<div align="center">Cloud & Infrastructure
+<img src="https://skillicons.dev/icons?i=aws,terraform,kubernetes,docker,helm" alt="AWS, Terraform, Kubernetes, Docker and Helm" />
+CI/CD, GitOps & Automation
+<img src="https://skillicons.dev/icons?i=githubactions,jenkins,git" alt="GitHub Actions, Jenkins and Git" />
+Programming & Observability
+<img src="https://skillicons.dev/icons?i=python,bash,prometheus,grafana,linux" alt="Python, Bash, Prometheus, Grafana and Linux" /></div>
+Also familiar with: ArgoCD, Trivy, OIDC, AWS IAM/IRSA, Secrets Manager, SQLite, Groq LLM integration.
+🚀 Featured Projects
+☁️ Multi-Environment EKS Infrastructure Platform
+A reusable AWS Kubernetes platform built with Terraform and GitOps principles.
 
----
+AWS EKS · Terraform · Kubernetes · ArgoCD · Helm · IRSA · Prometheus · Grafana
+🧰 ShipKit — AWS Infrastructure Platform
+A reusable infrastructure and deployment foundation designed to help teams provision and operate cloud environments more consistently.
 
-## 🛠️ Tech Stack
+AWS · Terraform · Docker · Kubernetes · GitHub Actions
+🔐 ShipKit — Secure Product Platform
+A full-stack digital product platform with authentication, license-key generation, and automated deployment workflows.
 
-**Orchestration & Cloud**
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-FF9900?style=flat&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Helm](https://img.shields.io/badge/Helm-0F1689?style=flat&logo=helm&logoColor=white)
+Node.js · Docker · JWT · GitHub Actions · Nginx
+🤖 DevOps Job Application Automation
+An AI-assisted CLI workflow that collects job listings, scores them against a CV, and helps tailor application documents.
 
-**Infrastructure as Code & GitOps**
-![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat&logo=terraform&logoColor=white)
-![ArgoCD](https://img.shields.io/badge/ArgoCD-EF7B4D?style=flat&logo=argo&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
-![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=flat&logo=gitlab&logoColor=white)
-
-**Observability**
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat&logo=grafana&logoColor=white)
-
-**Scripting & Automation**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat&logo=ansible&logoColor=white)
-
-**Security & Identity**
-![AWS IAM](https://img.shields.io/badge/AWS_IAM-FF9900?style=flat&logo=amazonaws&logoColor=white)
-![Kubernetes RBAC](https://img.shields.io/badge/K8s_RBAC-326CE5?style=flat&logo=kubernetes&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-### 🤖 [DevOps Job Application Automation](https://github.com/Nessrinee/DevOps-Job-Application-Automation-)
-AI-powered CLI pipeline that scrapes DevOps job listings, scores them against my CV using Groq LLaMA, auto-tailors the CV per job, and compiles a ready-to-send PDF reducing application time by **80%**.
-`Python` `Playwright` `Groq LLaMA` `SQLite` `LaTeX`
-
-### ☁️ [Multi-Environment EKS Infrastructure Platform](https://github.com/Nessrinee/Multi-Environment-Infrastructure-Orchestration)
-Production-grade Kubernetes platform on AWS EKS with Terraform IaC, ArgoCD GitOps, External Secrets Operator, IRSA workload identity, and a full observability stack (Prometheus · Grafana · Loki).
-`Kubernetes` `AWS EKS` `Terraform` `ArgoCD` `Helm` `Prometheus`
-
-### 🔐 [ShipKit — Secure Product Platform](https://github.com/Nessrinee/ShipKit-red)
-Full-stack digital store with JWT authentication, HMAC-signed license key generation, and a penetration-tested REST API. Deployed via GitHub Actions CI/CD on a hardened Linux VPS.
-`Node.js` `Docker` `JWT` `GitHub Actions` `Nginx`
-
----
-
-## 📜 Certifications
-
-- ✅ **AWS Cloud Practitioner (CLF-02)** — [Verify](https://www.credly.com/badges/6618a670-75d7-4602-ad23-bf817696286b/public_url)
-- 🔄 **Certified Kubernetes Administrator (CKA)** — In Progress
-- 🔄 **AWS Solutions Architect Associate (SAA-C03)** — In Progress
-- 📅 **HashiCorp Terraform Associate** — Planned 2026
-
----
-
-## 📫 Let's connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nesrine-marouani-547651143/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://devops-portfolio-three-liart.vercel.app/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:nesrine.marouani22@hotmail.com)
-
----
-
-*🌍 Open to international mobility and global project opportunities
-🚀 Immediately available*
+Python · Playwright · Groq LLaMA · SQLite · LaTeX
+📊 GitHub Overview
+<div align="center"><img height="165" src="https://github-readme-stats.vercel.app/api?username=Nessrinee&show_icons=true&theme=tokyonight&hide_border=true" alt="Nesrine's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Nessrinee&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" /><img src="https://streak-stats.demolab.com?user=Nessrinee&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" /></div>📜 Certifications
+- ✅ AWS Certified Cloud Practitioner (CLF-C02)
+- 🔄 Certified Kubernetes Administrator (CKA) — In progress
+- 🔄 AWS Solutions Architect Associate — In progress
+- 📅 HashiCorp Terraform Associate — Planned
+🤝 Let's Connect
+I'm interested in Cloud, DevOps, and Platform Engineering opportunities, including international and remote roles.
+- Email: nesrine.marouani22@hotmail.com
+- Portfolio: devops-portfolio-devops.vercel.app
+- GitHub: @Nessrinee
+<div align="center">Available immediately · Open to international mobility 🌍
+</div>
