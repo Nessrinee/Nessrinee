@@ -1,0 +1,54 @@
+name: Profile activity (snake + six-month dashboard)
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"      # every 12 hours
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "profile_builder/activity.py"
+      - "profile_builder/build.py"
+      - "profile_builder/profile.py"
+      - ".github/workflows/profile-activity.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate contribution snake (dark + light)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-dark.svg?color_snake=#22d3ee&color_dots=#1a2431,#0b4a57,#0e7490,#22d3ee,#3fb950
+            dist/snake-light.svg?color_snake=#0891b2&color_dots=#ebedf0,#bdeaf2,#67d4e6,#0891b2,#1a7f37
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build six-month dashboard + snake cards
+        env:
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || secrets.GITHUB_TOKEN }}
+          GH_USER: ${{ github.repository_owner }}
+        run: python3 profile_builder/activity.py
+
+      - name: Publish dist/ to the output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+          keep_history: false
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
